@@ -103,7 +103,6 @@ params:
       email: rudern@wanderrudern.de
     - position: Ruderwart Jugend
       name:
-        - Carlos Fisch
         - Timo Schlichting
       email: jugendwart@wanderrudern.de
     - position: Ruderwart Marathon
@@ -128,7 +127,7 @@ params:
       name: Kai Wadewitz
       email: sponsoring@wanderrudern.de
     - position: Veranstaltungen
-      name: ""
+      name: Benjamin Twardowski
       email: ""
 menus:
   main:
