@@ -23,5 +23,5 @@ Frühstück + Abendessen machen wir selbst. Eine große Küche und ein Grillplat
 Wir machen 6 Tagesfahrten zwischen 30 und 50 km. 
 Diese Wanderfahrt richtet sich auch an Anfänger aller Altersklassen und Ruderer die eine entspannte Wanderfahrt, ohne Quartierwechsel suchen.
 
-![Bolmen Landkarte](./images/bolmen-unnen.jpg)
+![Båven Landkarte](./images/Karta_Baven.jpg)
 
