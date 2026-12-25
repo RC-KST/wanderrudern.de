@@ -10,7 +10,7 @@ images:
 
 ## Schweden direkt vor der Sonnenwende 
 
-![Quartier Bolmen](./images/10115.jpg)
+![Quartier Båven](./images/20261224_113658.jpg)
 
 Wir nehmen die Nachtfähre am Freitag ab Rostock. Start in Stahnsdorf gegen 16 Uhr. Fähre Rostock 23 Uhr. Samstag 7 Uhr in Trelleborg. 550 km zum Quartier.
 Rückreise erfolgt eine Woche später am Samstagnachmittag, wir nehmen die Nachtfähre ab Trelleborg und sind Sonntag Mittag wieder zur Hause.
