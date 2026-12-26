@@ -1,7 +1,7 @@
 ---
 draft: false
 author: "Stefan"
-begin: "2028-12-26"
+begin: "2027-12-26"
 title: Griechenland Peloponnes
 images:
 - src: "images/Einsame_Bucht_Griechenland_2024.jpg"
@@ -16,7 +16,7 @@ images:
 
 ## Geplant für Weihnachten 2028
 
-## 1 Woche in 2028, 2 Wochen in 2029 Teilstrecken sind möglich
+## 1 Woche in 2027, 2 Wochen in 2028 Teilstrecken sind möglich
 
 ### Rudern und Antike Ruinen
 
