@@ -34,6 +34,6 @@ Wir haben maximal 16 Ruderplätze.
 
 Zusätzlich zum Rudern bieten wir Ausflüge zu touristischen Highlights an. Epidauros, Korinth, Mykene, Argos, Mistras sind in der Nähe.
 
-Der Anhängertransport startet bereits am 23.12. und ist erst am 15.01. zurück. Wir fahren mit der Fähre ab Venedig nach Patras.
+Der Anhängertransport startet bereits am 23.12. und ist erst am 17.01. zurück. Wir fahren mit der Fähre ab Venedig nach Patras.
 
 Die Ruderer reisen per Flugzeug über Athen an.
