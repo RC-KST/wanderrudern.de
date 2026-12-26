@@ -1,7 +1,7 @@
 ---
 draft: false
 author: "Stefan"
-begin: "2027-07-01"
+begin: "2028-06-29"
 title: Norwegen Hardangerfjord
 images:
 - src: "images/Eidfjorden.jpg"
@@ -11,7 +11,7 @@ images:
 - src: "images/Hardangerfjord2.jpg"
   title: Hardangerfjord
 ---
-# 01. - 18. Juli 2027   Möglicherweise auf 2028 verschoben
+# 29.Juni - 16. Juli 2028   
 
 ![Hardangerfjord](./images/Hardangerfjord1.jpg)
 
