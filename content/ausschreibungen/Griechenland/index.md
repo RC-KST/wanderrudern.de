@@ -14,7 +14,7 @@ images:
   title: Griechenland
 ---
 
-## Geplant für Weihnachten 2028
+## Geplant für Weihnachten 2027
 
 ## 1 Woche in 2027, 2 Wochen in 2028 Teilstrecken sind möglich
 
