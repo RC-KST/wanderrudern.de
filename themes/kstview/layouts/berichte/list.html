@@ -6,7 +6,7 @@
 
     {{- partial "taxonomy/list-taxonomy.html" "typen" }}
 
-    {{- partial "intern/list-items.html" (dict "sort_param" "begin") }}
+    {{- partial "intern/list-items.html" (dict "sort_param" "Params.begin") }}
 
     {{- $pages := newScratch }}
     {{- range .Page.Pages.GroupByPublishDate "2006" }}

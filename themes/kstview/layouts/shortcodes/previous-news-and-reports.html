@@ -7,21 +7,28 @@
     {{< previous-news-and-reports >}}
     ```
 */}}
-{{ $sort_param := "date" }}
+{{ $sort_param := "Date" }}
+{{- $sort_by_date := eq $sort_param "Date" }}
 {{- if ne $.Site.Params.news_count 0 }}
 <h3 class="w-full text-center">{{ i18n "home_news_und_berichte" }}</h3>
 <ul>
-    {{- $pages := (append
+    {{- $pages := collections.Sort (append
         (page.GetPage "/neuigkeiten").RegularPages
-        (page.GetPage "/berichte").RegularPages).ByParam $sort_param }}
+        (page.GetPage "/berichte").RegularPages
+        ) $sort_param }}
     {{- $pages = $pages.Reverse }}
+
     {{- range first $.Site.Params.home.news_count $pages }}
     <li class="list-none ml-0 w-full flex py-1 px-3">
         <a class="w-full grow flex text-start flex-row" href="{{ .Permalink }}">
             <div class="flex-grow">{{- .Title }}</div>
-            {{- $date := (index .Params $sort_param) }}
-            {{- if not (eq $sort_param "date") }}{{ $date = (time $date) }}{{ end }}
-            <div>{{ with $date }}{{ .Format "02.01.2006" }}{{ end }}</div>
+            {{- $date := "" }}
+            {{- if $sort_by_date }}
+                {{- $date = .Date }}
+            {{- else }}
+                {{- $date = time (index .Params $sort_param) }}
+            {{- end }}
+            <div>{{ with $date }}{{ .Format "02.01.2006" }}{{ end }} </div>
         </a>
     </li>
     {{- end }}

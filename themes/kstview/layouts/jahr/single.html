@@ -4,9 +4,7 @@
     {{ .Content }}
 
     <div>
-        <!--$paginator := (.Paginate (.Pages.ByParam "date").Reverse .Site.Params.list.articles_per_site) --->
-
-        {{- range ((sort ($.GetPage "/berichte").RegularPages "Date" "desc").GroupByPublishDate "2006") }}
+        {{- range ((collections.Sort ($.GetPage "/berichte").RegularPages "Date" "desc").GroupByPublishDate "2006") }}
             {{- if eq .Key $page_name }}
             {{- range .Pages }}
                 {{ $page := . }}

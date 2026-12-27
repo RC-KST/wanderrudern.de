@@ -2,7 +2,7 @@
 
 {{- $args := . }}
 
-{{- $sort_param := "date" }}
+{{- $sort_param := "Date" }}
 {{- if and $args (isset $args "sort_param") }}{{ $sort_param = $args.sort_param }}{{ end }}
 
 {{- $reverse := true }}
@@ -11,7 +11,7 @@
 {{- $paginate := true }}
 {{- if and $args (isset $args "paginate" )}}{{ $paginate = $args.paginate}}{{ end }}
 
-{{- $pages := (page.Pages.ByParam $sort_param) }}
+{{- $pages := (collections.Sort page.Pages $sort_param) }}
 {{- if $reverse }}{{ $pages = $pages.Reverse }}{{ end }}
 {{- if $paginate }}
     {{- $paginator := (page.Paginate $pages site.Params.list.articles_per_site) }}

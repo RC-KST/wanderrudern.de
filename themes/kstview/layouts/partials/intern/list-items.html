@@ -6,7 +6,7 @@
 {{- $hide_past_posts := false }}
 {{- if and $args (isset $args "hide_past_posts") }}{{ $hide_past_posts = $args.hide_past_posts }}{{ end }}
 
-{{- $sort_param := "date" }}
+{{- $sort_param := "Date" }}
 {{- if and $args (isset $args "sort_param") }}{{ $sort_param = $args.sort_param }}{{ end }}
 
 {{- $reverse := true }}
@@ -15,14 +15,21 @@
 {{- $paginate := true }}
 {{- if and $args (isset $args "paginate" )}}{{ $paginate = $args.paginate}}{{ end }}
 
-{{- $pages := (page.Pages.ByParam $sort_param) }}
+{{- $pages := (collections.Sort page.Pages $sort_param) }}
 {{- if $reverse }}{{ $pages = $pages.Reverse }}{{ end }}
 {{- if $paginate }}
     {{- $paginator := (page.Paginate $pages site.Params.list.articles_per_site) }}
     {{- $pages = $paginator.Pages }}
 {{- end }}
 
-{{- $sort_by_date := eq $sort_param "date" }}
+{{- $sort_by_date := eq $sort_param "Date" }}
+{{/*
+    Here, we remove the unneeded "Params." prefix to uphold the naming convention upheld by hugo.
+    This was introduced after this implementation and is therefor a hack on our side.
+    TODO: Make it so we don't have to hack this in and allow everything outside
+    of the Params structure as well.
+*/}}
+{{- $sort_param = strings.Replace $sort_param "Params." "" }}
 {{- if $paginate }}
     <div class="flex justify-center">
         {{ partial "intern/pagination.html" (dict "page" page) }}
@@ -67,7 +74,7 @@
                     <div class="flex-grow font-bold flex flex-row flex-nowrap">{{ .Title }}</div>
                     <div>
                         {{- if $sort_by_date }}
-                            {{- .Params.date.Format $date_format }}
+                            {{- .Date.Format $date_format }}
                         {{- else }}
                             {{- (time (index .Params $sort_param)).Format $date_format }}
                         {{- end }}
