@@ -1,7 +1,7 @@
 ---
 draft: false
 author: "Stefan"
-begin: "2027-11-06"
+begin: "2027-06-11"
 title: Schweden Båven
 images:
 
